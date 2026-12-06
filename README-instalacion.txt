@@ -1,0 +1,1 @@
+En Settings > Pages selecciona Source: GitHub Actions. En Actions ejecuta Actualizar noticias > Run workflow. El workflow recopila noticias y publica la web cada 30 minutos aproximadamente. No se han probado las fuentes en GitHub.
